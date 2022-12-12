@@ -1,1 +1,2 @@
-Welcome to the C_Language_practice wiki!
+주차별 C언어&자료구조 연습 기록을 다뤘습니다.
+
